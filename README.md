@@ -1,50 +1,165 @@
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                     FALCON • SINAN                             -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ════════════════════════════════════════════════════════════════════════════ -->
+<!--                🦅 FALCON // SINAN — ADVANCED CYBER LAB README               -->
+<!-- ════════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-  <!-- Dynamic Waving Header -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:001F3F,100:000000&height=200&section=header&text=FALCON%20//%20SINAN&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35" width="100%"/>
+  <!-- Dynamic Header Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:050515,60:003366,100:00F7FF&height=250&section=header&text=FALCON%20%E2%9A%A1%20SINAN&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35" width="100%"/>
 
-  <!-- Typing SVG Banner -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Sinan+%F0%9F%A6%85;Cybersecurity+Enthusiast+%F0%9F%9B%A1%EF%B8%8F;Security+Tester+%7C+Script+Maker+%7C+Developer;Exploring+the+World+of+Offensive+Security;Welcome+to+my+digital+world..." alt="Typing SVG" />
+  <!-- Cyber Animated Typing Terminal -->
+  <a href="https://github.com/Falconsinan">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=ROOT%40FALCON%3A~%23+initiating_cyber_protocol...;Hey!+I'm+Sinan+(Falconsinan)+%F0%9F%A6%85;Offensive+Security+%7C+Ethical+Hacker+%F0%9F%9B%A1%EF%B8%8F;Python+%26+Bash+Automation+Architect;CTF+Player+%7C+Red+Teaming+Enthusiast;Think+like+an+attacker.+Build+like+a+defender." alt="Typing SVG" />
   </a>
 
-  <p align="center">
-    <b>🦅 "Think like an attacker. Build like a defender. Learn every day."</b>
-  </p>
+  <br><br>
 
-  <!-- Quick Badges -->
+  <!-- Status & Shield Badges -->
   <p align="center">
-    <img src="https://img.shields.io/badge/Focus-Offensive%20Security-00F7FF?style=for-the-badge&logo=kalilinux&logoColor=black"/>
-    <img src="https://img.shields.io/badge/Role-Security%20Tester-001F3F?style=for-the-badge&logo=shield&logoColor=00F7FF"/>
-    <img src="https://img.shields.io/badge/Status-Online%20%F0%9F%9F%A2-000000?style=for-the-badge&logo=python&logoColor=00F7FF"/>
+    <a href="https://github.com/Falconsinan">
+      <img src="https://img.shields.io/badge/SYSTEM%20STATUS-ONLINE%20%F0%9F%9F%A2-000000?style=for-the-badge&logo=gnubash&logoColor=00F7FF" />
+      <img src="https://img.shields.io/badge/FOCUS-OFFENSIVE%20SECURITY-000000?style=for-the-badge&logo=kalilinux&logoColor=00F7FF" />
+      <img src="https://img.shields.io/badge/CLEARANCE-LEVEL%2099-000000?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
+      <img src="https://img.shields.io/badge/ARCHITECTURE-RED%20TEAM-000000?style=for-the-badge&logo=tryhackme&logoColor=212C42" />
+    </a>
   </p>
 
 </div>
 
-<br>
+---
+
+### ⚡ `whoami` // TERMINAL CONSOLE
+
+```bash
+[+] USERNAME  : Falconsinan (Sinan)
+[+] ROLE      : Cyber Security Researcher & Automation Architect
+[+] SPECIALTY : Offensive Security, Vulnerability Recon & Scripting
+[+] OS        : Kali Linux / Custom Environment
+[+] MISSION   : Learn • Build • Break • Secure
+```
+
+> ⚠️ **ETHICAL DISCLAIMER**  
+> *All research, custom scripts, and security methodologies hosted within this hub are designed strictly for educational purposes, authorized security testing, and legal bug bounty/CTF engagements.*
 
 ---
 
-### 🧠 `whoami`
+### 🛡️ TECH ARSENAL & SKILL MATRIX
 
-```python
-class Sinan:
-    def __init__(self):
-        self.name = "Sinan"
-        self.codename = "Falconsinan 🦅"
-        self.roles = [
-            "Cybersecurity Enthusiast",
-            "Security Tester",
-            "Script Maker",
-            "Developer"
-        ]
-        self.current_focus = "Offensive Security & Automation"
-        self.mindset = "Learn • Build • Break • Secure"
-        self.motto = "Curiosity drives knowledge."
+#### **Languages & Scripting**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,bash,c,cpp,html,css,js,ts&theme=dark" />
+  </a>
+</p>
 
-    def execute_mission(self):
-        return "Continuous research, testing, and ethical hacking."
+#### **Security Tools & Platforms**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,docker,git,github,vscode,postman,network" />
+  </a>
+</p>
+
+#### **Specialized Toolkit Badges**
+<div align="left">
+
+  <img src="https://img.shields.io/badge/BURP%20SUITE-000000?style=for-the-badge&logo=burpsuite&logoColor=FF6600"/>
+  <img src="https://img.shields.io/badge/METASPLOIT-000000?style=for-the-badge&logo=rapid7&logoColor=EA1D25"/>
+  <img src="https://img.shields.io/badge/WIRESHARK-000000?style=for-the-badge&logo=wireshark&logoColor=1679A7"/>
+  <img src="https://img.shields.io/badge/NMAP-000000?style=for-the-badge&logo=linux&logoColor=00F7FF"/>
+  <img src="https://img.shields.io/badge/TERMUX-000000?style=for-the-badge&logo=termux&logoColor=00F7FF"/>
+
+</div>
+
+---
+
+### 🌐 EXPERTISE & DOMAINS
+
+| Domain | Focus Areas | Mastery |
+| :--- | :--- | :---: |
+| **Reconnaissance** | Passive/Active OSINT, Subdomain Enumeration, Asset Mapping | `ADVANCED` |
+| **Web Security** | OWASP Top 10, Auth Logic Bypasses, API Security Testing | `ADVANCED` |
+| **Automation** | Custom Python Recon Suites, Payload Generators, Bash Tooling | `EXPERT` |
+| **Offensive Labs** | CTF Capture The Flag, TryHackMe, HackTheBox, Vuln-Labs | `ACTIVE` |
+
+---
+
+### 📊 TELEMETRY & LIVE METRICS
+
+<div align="center">
+
+  <table border="0">
+    <tr>
+      <td>
+        <img src="https://github-readme-stats.vercel.app/api?username=Falconsinan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF&text_color=FFFFFF" height="180"/>
+      </td>
+      <td>
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Falconsinan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF" height="180"/>
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
+  <!-- Streak Stats Card -->
+  <img src="https://streak-stats.demolab.com?user=Falconsinan&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF" width="90%"/>
+
+</div>
+
+---
+
+### 📂 PROJECT VAULT & RESEARCH
+
+<details>
+<summary><b>🐍 01. Custom Automation & Recon Modules</b> <i>(Click to Expand)</i></summary>
+
+* **Automated Subdomain Enumerator:** Python-driven tool querying multiple passive sources and validating live targets.
+* **Smart Port & Service Scanner:** Lightweight scanner tailored for fast internal network discovery.
+* **Log Anomaly Analyzer:** Custom regex-based parser designed to extract suspicious payload signatures from server logs.
+</details>
+
+<details>
+<summary><b>🛡️ 02. Web Application Vulnerability Research</b> <i>(Click to Expand)</i></summary>
+
+* **Authentication Mechanics:** Auditing session token lifecycle, JWT misconfigurations, and OAuth implementations.
+* **Injection Analysis:** Deep-dives into SQLi, Blind XSS, and Server-Side Template Injection (SSTI) vectors.
+* **REST API Security:** Auditing API endpoints for Broken Object Level Authorization (BOLA) and rate-limiting issues.
+</details>
+
+<details>
+<summary><b>🧪 03. Cyber Security Labs & Writeups</b> <i>(Click to Expand)</i></summary>
+
+* **CTF Solutions:** Detailed walkthroughs and exploits for TryHackMe and HackTheBox machines.
+* **Containerized Vuln-Labs:** Custom Docker setups built to simulate real-world web application misconfigurations.
+</details>
+
+---
+
+### 🐍 CONTRIBUTION MATRIX
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Falconsinan/Falconsinan/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%"/>
+</div>
+
+---
+
+### 📡 TERMINAL COMMUNICATIONS
+
+<div align="center">
+
+  <a href="https://github.com/Falconsinan" target="_blank">
+    <img src="https://img.shields.io/badge/GITHUB-Falconsinan-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/sinanzzyy" target="_blank">
+    <img src="https://img.shields.io/badge/INSTAGRAM-Sinanzzyy-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+
+  <br><br>
+
+  <p>
+    <code>[ STATUS: LISTENING ]</code> • <code>[ ENCRYPTION: AES-256 ]</code> • <code>[ LOCATION: CYBERSPACE ]</code>
+  </p>
+
+  <!-- Footer Waving Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:001F3F,100:00F7FF&height=120&section=footer" width="100%"/>
+
+</div>
