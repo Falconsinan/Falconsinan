@@ -55,20 +55,18 @@
 #### **Security Tools & Platforms**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,docker,git,github,vscode,postman,network" />
+    <img src="https://skillicons.dev/icons?i=linux,kali,docker,git,github,vscode,postman&theme=dark" />
   </a>
 </p>
 
-#### **Specialized Toolkit Badges**
-<div align="left">
-
+#### **Specialized Security Toolkit**
+<p align="left">
   <img src="https://img.shields.io/badge/BURP%20SUITE-000000?style=for-the-badge&logo=burpsuite&logoColor=FF6600"/>
-  <img src="https://img.shields.io/badge/METASPLOIT-000000?style=for-the-badge&logo=rapid7&logoColor=EA1D25"/>
+  <img src="https://img.shields.io/badge/METASPLOIT-000000?style=for-the-badge&logo=metasploit&logoColor=EA1D25"/>
   <img src="https://img.shields.io/badge/WIRESHARK-000000?style=for-the-badge&logo=wireshark&logoColor=1679A7"/>
   <img src="https://img.shields.io/badge/NMAP-000000?style=for-the-badge&logo=linux&logoColor=00F7FF"/>
-  <img src="https://img.shields.io/badge/TERMUX-000000?style=for-the-badge&logo=termux&logoColor=00F7FF"/>
-
-</div>
+  <img src="https://img.shields.io/badge/TERMUX-000000?style=for-the-badge&logo=android&logoColor=00F7FF"/>
+</p>
 
 ---
 
@@ -87,21 +85,15 @@
 
 <div align="center">
 
-  <table border="0">
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=Falconsinan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF&text_color=FFFFFF" height="180"/>
-      </td>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Falconsinan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF" height="180"/>
-      </td>
-    </tr>
-  </table>
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api?username=Falconsinan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF&text_color=FFFFFF" height="170"/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Falconsinan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF" height="170"/>
+  </p>
 
   <br>
 
   <!-- Streak Stats Card -->
-  <img src="https://streak-stats.demolab.com?user=Falconsinan&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF" width="90%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Falconsinan&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF" width="85%"/>
 
 </div>
 
@@ -112,6 +104,8 @@
 <details>
 <summary><b>🐍 01. Custom Automation & Recon Modules</b> <i>(Click to Expand)</i></summary>
 
+<br>
+
 * **Automated Subdomain Enumerator:** Python-driven tool querying multiple passive sources and validating live targets.
 * **Smart Port & Service Scanner:** Lightweight scanner tailored for fast internal network discovery.
 * **Log Anomaly Analyzer:** Custom regex-based parser designed to extract suspicious payload signatures from server logs.
@@ -119,6 +113,8 @@
 
 <details>
 <summary><b>🛡️ 02. Web Application Vulnerability Research</b> <i>(Click to Expand)</i></summary>
+
+<br>
 
 * **Authentication Mechanics:** Auditing session token lifecycle, JWT misconfigurations, and OAuth implementations.
 * **Injection Analysis:** Deep-dives into SQLi, Blind XSS, and Server-Side Template Injection (SSTI) vectors.
@@ -128,16 +124,18 @@
 <details>
 <summary><b>🧪 03. Cyber Security Labs & Writeups</b> <i>(Click to Expand)</i></summary>
 
+<br>
+
 * **CTF Solutions:** Detailed walkthroughs and exploits for TryHackMe and HackTheBox machines.
 * **Containerized Vuln-Labs:** Custom Docker setups built to simulate real-world web application misconfigurations.
 </details>
 
 ---
 
-### 🐍 CONTRIBUTION MATRIX
+### 🐍 CONTRIBUTION GRAPH
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Falconsinan/Falconsinan/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%"/>
+  <img src="https://ghchart.rshah.org/00F7FF/Falconsinan" alt="Falconsinan's Github Contribution Chart" width="100%"/>
 </div>
 
 ---
